@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-stop-conditions"
+version = "0.1.0"
+description = "Composable stop conditions for agent loops — StopOnText, StopOnToolUse, StopAfterN, AnyOf, AllOf, Not. Zero dependencies."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = ["agents", "llm", "stop-conditions", "loop"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/MukundaKatta/agent-stop-conditions"
+
+[tool.setuptools.packages.find]
+where = ["src"]
